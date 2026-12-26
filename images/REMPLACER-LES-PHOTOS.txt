@@ -1,0 +1,11 @@
+Placez ici vos photos personnelles.
+Photo principale : hero.jpg
+Photo section à propos : about.jpg
+Photos des produits : dossier products/
+Les noms et chemins sont documentés dans README.md et js/products.js.
+
+
+Pour les catégories limitées à deux modèles :
+- mansouria: mansouria-1.jpg et mansouria-2.jpg dans images/products/
+- kabyle: kabyle-1.jpg et kabyle-2.jpg dans images/products/
+- chaoui: chaoui-1.jpg et chaoui-2.jpg dans images/products/

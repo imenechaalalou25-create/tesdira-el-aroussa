@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tesdira El Aroussa - Vente et location de tenues traditionnelles algériennes.">
+  <title>Tesdira El Aroussa | Vente & Location</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="login-gate" id="loginGate">
+  <div class="login-gate-card">
+    <div class="gate-seal">T</div>
+    <p class="gate-kicker">BIENVENUE · أهلاً وسهلاً</p>
+    <h1>TESDIRA <em>EL AROUSSA</em></h1>
+    <p class="gate-subtitle">L’élégance de nos traditions<br>أناقة تقاليدنا الجزائرية</p>
+    <form id="gateLoginForm">
+      <label>Nom / Identifiant · الاسم
+        <input id="gateName" type="text" placeholder="Entrez votre nom" autocomplete="username" required>
+      </label>
+      <label>Mot de passe · كلمة المرور
+        <input id="gatePassword" type="password" placeholder="Entrez votre mot de passe" autocomplete="current-password" required>
+      </label>
+      <button type="submit">Entrer dans la boutique · الدخول إلى المتجر</button>
+      <small>Veuillez remplir les deux champs pour accéder au site.<br>يرجى ملء الخانتين للدخول إلى الموقع.</small>
+    </form>
+  </div>
+</div>
+  <div class="topbar" data-i18n="topbar">Vente & location de tenues traditionnelles · Constantine</div>
+
+  <header class="header">
+    <a class="logo" href="#accueil" aria-label="Tesdira El Aroussa">
+      <span class="logo-seal">T</span>
+      <span class="logo-words"><b>TESDIRA <i>EL AROUSSA</i></b><small data-i18n="tagline">L'élégance de nos traditions</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button>
+    <nav id="navigation">
+      <a href="#accueil" data-i18n="navHome">Accueil</a>
+      <a href="#collection" data-i18n="navCollection">Collection</a>
+      <a href="#apropos" data-i18n="navAbout">À propos</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="#espace-client" class="client-nav" data-i18n="memberLogin">Espace client</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-button" id="languageButton">العربية</button>
+      <button class="header-icon" id="favoritesButton" aria-label="Favoris">♡ <span id="favoritesCount">0</span></button>
+      <button class="header-icon" id="cartButton" aria-label="Panier">♧ <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">UN ACCUEIL CHALEUREUX, UNE ÉLÉGANCE UNIQUE</p>
+        <h1 data-i18n="welcome">Bienvenue chez<br><em>Tesdira El Aroussa</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">Découvrez la beauté du patrimoine algérien à travers notre collection de tenues traditionnelles, disponibles à la vente et à la location pour vos plus beaux jours.</p>
+        <div class="hero-buttons">
+          <a href="#collection" class="button button-gold" data-i18n="discover">Découvrir la collection</a>
+          <a href="#espace-client" class="button button-outline" data-i18n="memberLogin">Espace client</a>
+          <a href="#apropos" class="simple-link" data-i18n="knowMore">En savoir plus ↗</a>
+        </div>
+        <div class="hero-signature"><span></span><small data-i18n="heroSignature">Votre élégance, notre passion.</small></div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- PHOTO PRINCIPALE : remplacez images/hero.jpg par votre propre photo -->
+        <div class="hero-photo">
+          <img src="images/hero.png" alt="Tenue traditionnelle - Tesdira El Aroussa">
+        </div>
+        <div class="round-stamp"><small>TESDIRA</small><b>EA</b><small>EL AROUSSA</small></div>
+        <div class="photo-caption"><span>✦</span><span data-i18n="photoCaption">Tradition & raffinement</span></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div><b>01</b><span data-i18n="featureOne">Tenues traditionnelles</span></div>
+      <div><b>02</b><span data-i18n="featureTwo">Vente & location</span></div>
+      <div><b>03</b><span data-i18n="featureThree">Réservation facile</span></div>
+    </section>
+
+
+
+    <section class="section categories">
+      <div class="section-title">
+        <div><p class="eyebrow" data-i18n="categoriesEyebrow">NOTRE UNIVERS</p><h2 data-i18n="categoriesTitle">Explorez nos catégories</h2></div>
+        <p data-i18n="categoriesDescription">Des tenues choisies avec soin pour célébrer vos moments précieux.</p>
+      </div>
+      <div class="category-list" id="categoryList">
+        <button class="category active" data-category="all"><span>✧</span><b data-i18n="all">Tout voir</b><small data-i18n="allSub">Toute la collection</small></button>
+        <button class="category" data-category="Fergani"><span>❋</span><b>Fergani</b><small data-i18n="ferganiSub">L'élégance constantinoise</small></button>
+        <button class="category" data-category="Karakou"><span>✦</span><b>Karakou</b><small data-i18n="karakouSub">Broderies raffinées</small></button>
+        <button class="category" data-category="Caftan"><span>◇</span><b>Caftan</b><small data-i18n="caftanSub">Charme intemporel</small></button>
+        <button class="category" data-category="Chaoui"><span>❀</span><b data-i18n="chaoui">Chaoui</b><small data-i18n="chaouiSub">Couleurs du patrimoine</small></button>
+        <button class="category" data-category="Kabyle"><span>✺</span><b data-i18n="kabyle">Kabyle</b><small data-i18n="kabyleSub">Tradition et couleurs</small></button>
+        <button class="category" data-category="Mansouria"><span>✧</span><b>Mansouria</b><small>Élégance traditionnelle</small></button>
+        <button class="category" data-category="Blouza"><span>❋</span><b>Blouza</b><small>Une touche de finesse</small></button>
+      </div>
+    </section>
+
+    <section class="section collection" id="collection">
+      <div class="section-title collection-title">
+        <div><p class="eyebrow" data-i18n="collectionEyebrow">LA BOUTIQUE</p><h2 data-i18n="collectionTitle">Notre collection</h2></div>
+        <div class="tools">
+          <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher une tenue..." data-i18n-placeholder="searchPlaceholder"></label>
+          <select id="sortSelect" aria-label="Trier">
+            <option value="default" data-i18n="sortDefault">À la une</option>
+            <option value="asc" data-i18n="sortAsc">Prix croissant</option>
+            <option value="desc" data-i18n="sortDesc">Prix décroissant</option>
+          </select>
+        </div>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="all" data-i18n="filterAll">Tout</button>
+        <button class="filter" data-filter="sale" data-i18n="filterSale">Vente</button>
+        <button class="filter" data-filter="rent" data-i18n="filterRent">Location</button>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="products" id="productsGrid"></div>\n      <p class="collection-note" id="collectionNote">5 modèles par catégorie · Photos de démonstration à remplacer par vos propres modèles.</p>
+      <p class="empty hidden" id="emptyMessage" data-i18n="empty">Aucun article trouvé.</p>
+    </section>
+
+    <section class="about" id="apropos">
+      <div class="about-image">
+        <!-- PHOTO À PROPOS : remplacez images/about.jpg par votre propre photo -->
+        <img src="images/about.jpg" alt="Notre univers"
+             onerror="this.src='https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85'">
+      </div>
+      <div class="about-content">
+        <p class="eyebrow" data-i18n="aboutEyebrow">NOTRE HISTOIRE</p>
+        <h2 data-i18n="aboutTitle">La tradition avec<br><em>une touche d'élégance.</em></h2>
+        <p data-i18n="aboutText">Tesdira El Aroussa célèbre la richesse des tenues traditionnelles algériennes. Nous vous accompagnons dans vos préparatifs en proposant des pièces à louer ou à acheter, pour que chaque occasion devienne un beau souvenir.</p>
+        <a href="#contact" class="simple-link" data-i18n="contactLink">Contactez-nous ↗</a>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contact">
+      <p class="eyebrow" data-i18n="contactEyebrow">UNE QUESTION ?</p>
+      <h2 data-i18n="contactTitle">Préparons ensemble votre belle occasion.</h2>
+      <p data-i18n="contactText">Contactez-nous pour connaître les disponibilités et les détails de réservation.</p>
+      <div class="contact-actions">
+        <a class="button button-dark" href="https://wa.me/213542379677" target="_blank" rel="noopener" data-i18n="contactButton">Nous contacter sur WhatsApp</a>
+        <a class="button button-outline" href="tel:+213542379677">Appeler : 0542379677</a>
+        <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=Hraicha+Ammar%2C+Ain+Smara%2C+Constantine%2C+Algeria" target="_blank" rel="noopener">Voir notre localisation</a>
+      </div>
+      <p class="contact-address"><strong>Adresse de la boutique :</strong> Hraicha Ammar, Aïn Smara, Constantine, Algérie</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div><a class="logo footer-logo" href="#accueil"><span class="logo-seal">T</span><span class="logo-words"><b>TESDIRA <i>EL AROUSSA</i></b><small data-i18n="tagline">L'élégance de nos traditions</small></span></a><p data-i18n="footerPhrase">La beauté de nos traditions, à votre portée.</p></div>
+      <div><b data-i18n="footerExplore">Explorer</b><a href="#collection" data-i18n="navCollection">Collection</a><a href="#apropos" data-i18n="navAbout">À propos</a></div>
+      <div><b data-i18n="footerContact">Contact</b><a href="tel:+213542379677">0542379677</a><a href="https://wa.me/213542379677" target="_blank" rel="noopener">WhatsApp</a><span>Hraicha Ammar, Aïn Smara, Constantine, Algérie</span><a href="https://www.google.com/maps/search/?api=1&query=Hraicha+Ammar%2C+Ain+Smara%2C+Constantine%2C+Algeria" target="_blank" rel="noopener">Voir sur Google Maps</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Tesdira El Aroussa</span><span data-i18n="rights">Tous droits réservés.</span><button id="adminButton" data-i18n="admin">Administration</button></div>
+  </footer>
+
+  <div class="shade hidden" id="shade"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head"><h2 data-i18n="cartTitle">Mon panier</h2><button class="close" data-close>×</button></div>
+    <div class="drawer-content" id="cartContent"></div>
+    <div class="drawer-bottom"><div class="total"><span data-i18n="estimatedTotal">Total estimé</span><b id="cartTotal">0 DA</b></div><button class="button button-gold wide" id="orderButton" data-i18n="order">Valider ma demande</button><small data-i18n="demo">Démonstration : aucune transaction réelle.</small></div>
+  </aside>
+  <aside class="drawer" id="favoritesDrawer">
+    <div class="drawer-head"><h2 data-i18n="favoritesTitle">Mes favoris</h2><button class="close" data-close>×</button></div>
+    <div class="drawer-content" id="favoritesContent"></div>
+  </aside>
+
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true"></div>
+  <div class="modal hidden" id="adminModal" role="dialog" aria-modal="true"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

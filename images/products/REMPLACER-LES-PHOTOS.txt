@@ -1,0 +1,11 @@
+PHOTOS DES MODELES
+Ajoutez vos photos dans ce dossier en gardant les noms :
+fergani-1.jpg ... fergani-5.jpg
+karakou-1.jpg ... karakou-5.jpg
+caftan-1.jpg ... caftan-5.jpg
+chaoui-1.jpg ... chaoui-5.jpg
+kabyle-1.jpg ... kabyle-5.jpg
+mansouria-1.jpg ... mansouria-5.jpg
+blouza-1.jpg ... blouza-5.jpg
+gandoura-1.jpg ... gandoura-5.jpg
+Chaque catégorie contient 5 modèles de démonstration. Remplacez chaque image par la vôtre.
